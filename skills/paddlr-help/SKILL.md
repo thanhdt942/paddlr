@@ -36,6 +36,7 @@ Match the user's question against Paddlr's catalog below (check [paddlr-mode/SKI
 | Strip unnecessary comments and fix hidden workarounds | `no-comments` | [no-comments/SKILL.md](../no-comments/SKILL.md) |
 | Remove AI writing tells from docs, specs, or PR text | `unslop` | [unslop/SKILL.md](../unslop/SKILL.md) |
 | Stop agents from repeating the same repo mistake | `correct` | [correct/SKILL.md](../correct/SKILL.md) |
+| Write or review technical docs, RFCs, or PR descriptions | `technical-writing` | [technical-writing/SKILL.md](../technical-writing/SKILL.md) & [05-principles-and-skills.md](../../docs/guide/05-principles-and-skills.md) |
 | Ask why a design/decision exists (`decisions/`, `specs/`, git) | `why` | [why/SKILL.md](../why/SKILL.md) |
 | Trace how code behaves at runtime | `how` | [how/SKILL.md](../how/SKILL.md) |
 | Understand autonomy levels (Level 1–3, hard stops) & `ui.todo` | Autonomy & Verification guide | [04-autonomy-and-verification.md](../../docs/guide/04-autonomy-and-verification.md) |

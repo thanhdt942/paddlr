@@ -78,7 +78,7 @@ After installing, run `/setup-paddlr` (or ask your agent to *"setup paddlr"*) to
 
 ## Core Skills
 
-Paddlr ships **57 Agent Skills** (all lazy-loaded with `disable-model-invocation: true` except `setup-paddlr`), including 22 playbooks under `paddlr-mode` and 26 engineering principles:
+Paddlr ships **58 Agent Skills** (all lazy-loaded with `disable-model-invocation: true` except `setup-paddlr`), including 22 playbooks under `paddlr-mode` and 26 engineering principles:
 
 | Skill | Purpose |
 |---|---|
@@ -91,7 +91,7 @@ Paddlr ships **57 Agent Skills** (all lazy-loaded with `disable-model-invocation
 | `test-driven-development` | Strict RED -> GREEN -> REFACTOR execution |
 | `sre-debugging` | Evidence-based root-cause investigation before fixing |
 | `code-review` / `interrogate` | Spec-alignment review and adversarial red-teaming |
-| `no-comments` / `unslop` / `correct` | Comment/workaround audit, prose cleanup, and structural mistake prevention |
+| `no-comments` / `unslop` / `correct` / `technical-writing` | Comment/workaround audit, prose cleanup, structural mistake prevention, and technical documentation standards |
 | `why` / `how` / `architect` | Historical rationale, runtime tracing, and boundary/type modeling |
 | `release-management` / `skill-creator` | Governed releases (`RELEASE.md`) and authoring new Agent Skills |
 

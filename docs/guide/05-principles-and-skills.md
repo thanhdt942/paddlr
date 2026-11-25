@@ -16,6 +16,7 @@ All specialized craft skills are lazy-loaded (`disable-model-invocation: true`) 
 - **`no-comments`:** Runs the [comment-sicko.md](../../skills/no-comments/comment-sicko.md) audit (via `agent.delegate` or Single-Agent fallback) to delete narration/workaround comments, refactor root causes behind `MUST KILL` flags, and encode internal constraints in types/lints/tests.
 - **`unslop`:** Strips AI writing tells and filler from prose, specs, docs, and PR descriptions using numbered rules.
 - **`correct`:** Turns recurring agent mistakes into structural impossibility (architecture -> types/lint -> behavior tests -> docs last).
+- **`technical-writing`:** Layered technical-writing standard (Diátaxis structure, Google developer style, STE rules, Global English) for authoring or reviewing documentation, specs, RFCs, and PR descriptions.
 - **`architect`:** Shapes data models, state machines, and module boundaries before logic is written.
 - **`interrogate`:** Adversarial red-teaming where findings survive only with an empirical reproduction command.
 - **`why` / `how`:** Cited historical rationale (`decisions/`, `specs/`, git history) vs. live runtime behavior tracing.

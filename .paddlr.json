@@ -1,0 +1,12 @@
+{
+  "root": "docs/paddlr",
+  "specs": "docs/paddlr/specs",
+  "plans": "docs/paddlr/plans",
+  "decisions": "docs/paddlr/decisions",
+  "decisionsIndex": "docs/paddlr/DECISIONS.md",
+  "project": "docs/paddlr/PROJECT.md",
+  "autonomy": {
+    "pauseOnAmbiguity": false,
+    "pauseBeforeCode": "never"
+  }
+}
