@@ -42,15 +42,9 @@ agy plugin install https://github.com/thanhdt942/paddlr
 
 ### Claude Code
 
-```text
-/plugin install paddlr --marketplace thanhdt942/paddlr
-```
-
-Or in two steps on older versions:
-
-```text
-/plugin marketplace add thanhdt942/paddlr
-/plugin install paddlr@paddlr
+```bash
+claude plugin marketplace add thanhdt942/paddlr
+claude plugin install paddlr@paddlr
 ```
 
 ### OpenCode
