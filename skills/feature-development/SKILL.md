@@ -1,6 +1,6 @@
 ---
 name: feature-development
-description: Orchestrate end-to-end software feature development from requirement intake to verified completion. Coordinates existing engineering skills (writing-specs, writing-plans, test-driven-development, code-review, sre-debugging) without duplicating their internals. Use when the user asks to build a new feature, implement a user story, add new functionality, extend an existing module, or run a structured feature development workflow.
+description: Orchestrate end-to-end software feature development from requirement intake to verified completion. Coordinates existing engineering skills (writing-specs, writing-plans, test-driven-development, ui-testing, code-review, sre-debugging) without duplicating their internals. Use when the user asks to build a new feature, implement a user story, add new functionality, extend an existing module, or run a structured feature development workflow.
 disable-model-invocation: true
 ---
 
@@ -37,7 +37,7 @@ Execute feature development in six sequential phases. Read the designated refere
 
 2. **Workflow Triage**
    - Assess complexity, risk, and ambiguity to select which activities and companion skills are required.
-   - Read `references/workflow-decisions.md` to decide whether to invoke `writing-specs`, `writing-plans`, `test-driven-development`, or `code-review`, or when a step can be skipped.
+   - Read `references/workflow-decisions.md` to decide whether to invoke `writing-specs`, `writing-plans`, `test-driven-development`, `ui-testing`, or `code-review`, or when a step can be skipped.
 
 3. **Specification and Planning (Conditional)**
    - If the feature has multiple behaviors, edge cases, or unclear acceptance criteria, delegate to `writing-specs`.
@@ -52,6 +52,7 @@ Execute feature development in six sequential phases. Read the designated refere
 
 5. **Verification and Review**
    - Run relevant test suites, type checks, linters, and builds to gather concrete evidence.
+   - When acceptance criteria include user-facing browser or desktop UI behavior, read `skills/ui-testing/SKILL.md` (`ui-testing`) to execute UI verification, handle interactive desktop approval or deferral without blocking independent work, and collect UI evidence.
    - If the change has meaningful blast radius or complexity, delegate review to `code-review` and address findings.
 
 6. **Completion Gate**
@@ -65,6 +66,7 @@ Delegate specialized work instead of re-inventing it inline:
 - **`writing-specs`**: Clarify behavioral requirements, edge cases, and acceptance criteria.
 - **`writing-plans`**: Break multi-component features into an ordered execution plan.
 - **`test-driven-development`**: Drive deterministic logic implementation through red-green-refactor cycles.
+- **`ui-testing`**: Verify user-facing browser and desktop UI behavior, enforce desktop approval/deferral rules, and collect UI evidence.
 - **`sre-debugging`**: Perform hypothesis-driven root cause analysis when tests or runtime behavior fail unexpectedly.
 - **`code-review`**: Audit diffs for correctness, maintainability, security, and edge cases before finalizing.
 

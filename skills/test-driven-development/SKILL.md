@@ -20,6 +20,7 @@ Write the test first. Watch it fail for the right behavioral reason. Write the m
 - **Directory layout, lazy creation, sizing & evidence:** [references/artifact-lifecycle-and-evidence.md](references/artifact-lifecycle-and-evidence.md)
 - **Worked examples & common failure modes:** [references/examples-and-failure-modes.md](references/examples-and-failure-modes.md)
 - **Deterministic artifact validator:** [scripts/validate_test_artifacts.py](scripts/validate_test_artifacts.py)
+- **Browser & desktop UI verification handoff:** Read `skills/ui-testing/SKILL.md` when user-facing UI checks require live browser/desktop execution, approval/deferral handling, or UI evidence collection (reusing the same `TC-*` specs, `runs/YYYY-MM-DD-NNN.md` reports, and `bugs/` artifacts).
 
 ## The Iron Law
 
@@ -100,6 +101,7 @@ Only after GREEN:
 ### 6. Regression, Reporting & Completion
 
 - Run relevant regression tests and record accurate statuses: `PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `SKIPPED`.
+- When user-facing browser or desktop UI acceptance criteria require live verification, read `skills/ui-testing/SKILL.md` for UI execution methods, interactive approval/deferral (`NOT RUN` — `Pending interactive approval`), and evidence capture; record outcomes in the same `runs/YYYY-MM-DD-NNN.md` and `bugs/` artifacts without duplicating `TC-*` IDs.
 - Report unexecuted tests, uncovered acceptance criteria, and required `manual` verifications explicitly — never infer full pass from a partial run.
 - Link failures to an external issue tracker ID or a lightweight `docs/paddlr/tests/bugs/BUG-NNN.md` ([references/bug-report-template.md](references/bug-report-template.md)).
 - When test artifacts under `docs/paddlr/tests/` were created or modified, run:
