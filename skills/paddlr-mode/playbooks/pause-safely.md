@@ -12,6 +12,7 @@ This action is explicit only. On instructions like "keep going", "run until done
    - Record the last verified step and current checkpoint.
    - Record exact next action on resume.
    - List touched key files and active branch.
+   - Note any pending deferred UI verification cases (`NOT RUN` — `Pending interactive approval`, per `skills/ui-testing/SKILL.md`) so resume can batch and re-evaluate them without duplication.
    - Note any known gotchas or incomplete thoughts.
 
 **Reply:** where you paused in the loop, what is on disk versus active context (paths, no raw diff dumps), the commits made, whether the tree is clean, and the exact first action to take upon resuming.
