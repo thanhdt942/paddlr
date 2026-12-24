@@ -26,6 +26,7 @@ class TestPaddlrConfig(unittest.TestCase):
             self.assertEqual(paths["decisions"], root / "docs" / "paddlr" / "decisions")
             self.assertEqual(paths["decisionsIndex"], root / "docs" / "paddlr" / "DECISIONS.md")
             self.assertEqual(paths["project"], root / "docs" / "paddlr" / "PROJECT.md")
+            self.assertEqual(paths["tests"], root / "docs" / "paddlr" / "tests")
 
     def test_custom_root_cascades_to_unspecified_subpaths(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -41,12 +42,13 @@ class TestPaddlrConfig(unittest.TestCase):
             self.assertEqual(paths["decisions"], root / ".paddlr-docs" / "decisions")
             self.assertEqual(paths["decisionsIndex"], root / ".paddlr-docs" / "DECISIONS.md")
             self.assertEqual(paths["project"], root / ".paddlr-docs" / "PROJECT.md")
+            self.assertEqual(paths["tests"], root / ".paddlr-docs" / "tests")
 
     def test_partial_subpath_overrides(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp).resolve()
             (root / ".paddlr.json").write_text(
-                json.dumps({"decisions": "docs/adr", "plans": ".local/plans"}),
+                json.dumps({"decisions": "docs/adr", "plans": ".local/plans", "tests": "docs/qa"}),
                 encoding="utf-8",
             )
             paths = resolve_memory_paths(root)
@@ -56,6 +58,7 @@ class TestPaddlrConfig(unittest.TestCase):
             self.assertEqual(paths["decisions"], root / "docs" / "adr")
             self.assertEqual(paths["decisionsIndex"], root / "docs" / "paddlr" / "DECISIONS.md")
             self.assertEqual(paths["project"], root / "docs" / "paddlr" / "PROJECT.md")
+            self.assertEqual(paths["tests"], root / "docs" / "qa")
 
     def test_malformed_json_raises_value_error(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -84,6 +87,13 @@ class TestPaddlrConfig(unittest.TestCase):
 
             (root / ".paddlr.json").write_text(
                 json.dumps({"plans": "/etc/plans"}),
+                encoding="utf-8",
+            )
+            with self.assertRaises(ValueError):
+                resolve_memory_paths(root)
+
+            (root / ".paddlr.json").write_text(
+                json.dumps({"tests": "../outside-tests"}),
                 encoding="utf-8",
             )
             with self.assertRaises(ValueError):

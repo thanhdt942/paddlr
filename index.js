@@ -34,7 +34,7 @@ Available Skills:
 - skills/feature-development: Orchestrate end-to-end feature delivery coordinating all companion skills
 - skills/writing-specs: Clarify requirements and draft reviewable feature specifications in docs/paddlr/specs/
 - skills/writing-plans: Decompose approved specifications into verifiable, contract-first implementation plans in docs/paddlr/plans/
-- skills/test-driven-development: Implement code strictly test-first (RED -> GREEN -> REFACTOR)
+- skills/test-driven-development: Implement code strictly test-first (RED -> GREEN -> REFACTOR) with traceable test artifacts in docs/paddlr/tests/
 - skills/sre-debugging: Systematic root cause analysis and scientific troubleshooting for bugs and failures
 - skills/code-review: Independent, read-only code review before merging or completing tasks
 - skills/release-management: Manage software release lifecycle and persist release conventions in RELEASE.md

@@ -42,6 +42,6 @@ You can tune pause behavior per repository in `.paddlr.json` (defaults shown):
 
 ## Evidence-Based Verification
 
-Every verification claim carries an explicit status (`PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `NOT APPLICABLE`) backed by verbatim terminal output. Compilation alone or agent self-reports never satisfy `principle-prove-it-works`.
+Every verification claim carries an explicit status (`PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `SKIPPED`, `NOT APPLICABLE`) backed by verbatim terminal output or a recorded test run report under `docs/paddlr/tests/runs/` (`test-driven-development`). Compilation alone or agent self-reports never satisfy `principle-prove-it-works`.
 
 Next: [Principles and craft skills](05-principles-and-skills.md).

@@ -12,6 +12,7 @@ Verify every applicable item below during Phase 6 (Completion Gate) before decla
 
 - [ ] Relevant unit, integration, or end-to-end tests covering the new feature were executed and passed.
 - [ ] Existing tests in affected areas were executed to confirm no unhandled regressions were introduced.
+- [ ] When human-readable test artifacts apply (`docs/paddlr/tests/` or `.paddlr.json` `"tests"`), affected `test-cases/` and `runs/` reports accurately distinguish `PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, and `SKIPPED` (including any manual checks) and pass `validate_test_artifacts.py`.
 - [ ] Build, type-checking, and linting checks relevant to the modified files were executed and passed.
 
 ## 3. Code Quality and Review
