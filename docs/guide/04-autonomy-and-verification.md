@@ -42,6 +42,6 @@ You can tune pause behavior per repository in `.paddlr.json` (defaults shown):
 
 ## Evidence-Based Verification
 
-Every verification claim carries an explicit status (`PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `SKIPPED`, `NOT APPLICABLE`) backed by verbatim terminal output or a recorded test run report under `docs/paddlr/tests/runs/` (`test-driven-development`). Compilation alone or agent self-reports never satisfy `principle-prove-it-works`.
+Every verification claim carries an explicit status (`PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `SKIPPED`, `NOT APPLICABLE`) backed by verbatim terminal output or a recorded test run report under `docs/paddlr/tests/runs/` (`test-driven-development`). Compilation alone or agent self-reports never satisfy `principle-prove-it-works`. For user-facing browser or desktop UI acceptance criteria, playbooks route to [skills/ui-testing/SKILL.md](../../skills/ui-testing/SKILL.md), which prefers least-intrusive automated/headless verification, requires explicit approval before controlling the user's active desktop, and defers unapproved interactive checks as `NOT RUN` (`Pending interactive approval`) without blocking independent work.
 
 Next: [Principles and craft skills](05-principles-and-skills.md).

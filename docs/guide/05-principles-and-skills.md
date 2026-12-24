@@ -19,6 +19,7 @@ All specialized craft skills are lazy-loaded (`disable-model-invocation: true`) 
 - **`technical-writing`:** Layered technical-writing standard (Diátaxis structure, Google developer style, STE rules, Global English) for authoring or reviewing documentation, specs, RFCs, and PR descriptions.
 - **`architect`:** Shapes data models, state machines, and module boundaries before logic is written.
 - **`interrogate`:** Adversarial red-teaming where findings survive only with an empirical reproduction command.
+- **`ui-testing`:** Lazy-loaded browser and desktop UI verification skill enforcing least-intrusive execution, explicit active-desktop approval safeguards, non-blocking deferred verification (`NOT RUN` — `Pending interactive approval`), dependency-aware completion, and TDD artifact reuse.
 - **`why` / `how`:** Cited historical rationale (`decisions/`, `specs/`, git history) vs. live runtime behavior tracing.
 - **`setup-paddlr`:** Auto-invocable repository onboarding (`docs/paddlr/` or `.paddlr.json`, optional model profiles, optional verification skill offer).
 - **`paddlr-help`:** Lazy-loaded, strictly read-only advisor (`/paddlr-help`) that recommends the right skill, playbook, or principle with a doc link and copy-paste prompt without executing the task.
