@@ -10,6 +10,7 @@ Use these rules during Phase 2 (Workflow Triage) and whenever scope or risk chan
 | Feature has multiple behaviors, edge cases, or unclear UX/API contracts | Use `writing-specs` | Align on behavior before investing in implementation |
 | Change touches multiple components, layers, or data models | Use `writing-plans` | Prevent missed dependencies and ad-hoc edits |
 | Logic is deterministic and testable with automated tests | Use `test-driven-development` | Catch regressions early and keep design modular |
+| Feature adds or modifies user-facing browser or desktop UI behavior | Read `skills/ui-testing/SKILL.md` (`ui-testing`) | Verify real UI behavior with least-intrusive tooling, approval safeguards, and honest evidence |
 | Unexpected test failure, regression, or unclear runtime error | Use `sre-debugging` | Verify root cause before changing code |
 | Change has significant blast radius, complex logic, or sensitive impact | Use `code-review` | Catch subtle defects, security issues, and style drift |
 
@@ -49,6 +50,16 @@ Invoke when:
 Skip when:
 
 - The change is purely declarative (static copy, styling tweaks, configuration files) where automated unit tests add little value. Still verify via build, lint, or manual check.
+
+### `ui-testing`
+
+Read `skills/ui-testing/SKILL.md` when:
+
+- Acceptance criteria cover user-facing browser or desktop UI flows, routing, forms, interactive components, responsive layout, visual behavior, keyboard/focus, accessibility, or UI regressions.
+
+Skip when:
+
+- The change is backend-only, CLI-only, library-only, or introduces no user-facing UI behavior (`NOT APPLICABLE`).
 
 ### `sre-debugging`
 

@@ -29,13 +29,15 @@ Match the user's question against Paddlr's catalog below (check [paddlr-mode/SKI
 | Record or supersede an immutable ADR | `writing-decisions` (`/adr`) | [writing-decisions/SKILL.md](../writing-decisions/SKILL.md) & [03-specs-plans-adrs.md](../../docs/guide/03-specs-plans-adrs.md) |
 | Check whether code drifted from specs, ADRs, or `PROJECT.md` | `sync-docs` | [sync-docs/SKILL.md](../sync-docs/SKILL.md) |
 | Diagnose and fix a bug scientifically with a failing repro test | `playbooks/bug-fix.md` + `sre-debugging` | [bug-fix.md](../paddlr-mode/playbooks/bug-fix.md) & [sre-debugging/SKILL.md](../sre-debugging/SKILL.md) |
-| Implement code test-first (RED -> GREEN -> REFACTOR) | `test-driven-development` | [test-driven-development/SKILL.md](../test-driven-development/SKILL.md) |
+| Implement code test-first (RED -> GREEN -> REFACTOR) or author traceable test cases, run reports, and bug reports (`docs/paddlr/tests/`) | `test-driven-development` | [test-driven-development/SKILL.md](../test-driven-development/SKILL.md) |
+| Verify user-facing browser or desktop UI behavior, handle desktop control approval/deferral, and capture UI evidence | `ui-testing` | [ui-testing/SKILL.md](../ui-testing/SKILL.md) |
 | Model types, state machines, or module boundaries first | `architect` | [architect/SKILL.md](../architect/SKILL.md) |
 | Review a PR for spec alignment and maintainability | `code-review` | [code-review/SKILL.md](../code-review/SKILL.md) |
 | Adversarially red-team a risky diff (proven repros only) | `interrogate` | [interrogate/SKILL.md](../interrogate/SKILL.md) |
 | Strip unnecessary comments and fix hidden workarounds | `no-comments` | [no-comments/SKILL.md](../no-comments/SKILL.md) |
 | Remove AI writing tells from docs, specs, or PR text | `unslop` | [unslop/SKILL.md](../unslop/SKILL.md) |
 | Stop agents from repeating the same repo mistake | `correct` | [correct/SKILL.md](../correct/SKILL.md) |
+| Write or review technical docs, RFCs, or PR descriptions | `technical-writing` | [technical-writing/SKILL.md](../technical-writing/SKILL.md) & [05-principles-and-skills.md](../../docs/guide/05-principles-and-skills.md) |
 | Ask why a design/decision exists (`decisions/`, `specs/`, git) | `why` | [why/SKILL.md](../why/SKILL.md) |
 | Trace how code behaves at runtime | `how` | [how/SKILL.md](../how/SKILL.md) |
 | Understand autonomy levels (Level 1–3, hard stops) & `ui.todo` | Autonomy & Verification guide | [04-autonomy-and-verification.md](../../docs/guide/04-autonomy-and-verification.md) |

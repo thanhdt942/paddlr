@@ -12,5 +12,5 @@ Invoked at the conclusion of every code-modifying playbook.
      - `## Scope`: Explicit boundaries of what was touched versus what was left out.
      - `## Tradeoffs`: Key alternatives evaluated and rejected.
      - `## Blast Radius`: Runtime risks, dependency impact, and failure modes.
-     - `## Verification`: Verbatim command outputs, test results, and passing metrics.
+     - `## Verification`: Verbatim command outputs, test results, and passing metrics. If any required UI verification check remains `NOT RUN` (for example, `Pending interactive approval` per `skills/ui-testing/SKILL.md`) or `BLOCKED`, report implementation status separately from verification status and list every unresolved check explicitly.
 4. **Open Ready for Review:** Open PRs ready for review (never draft) via GitHub CLI (`gh pr create`), git push, or the repository host forge. Opening a PR does not conclude the task until verified by CI.

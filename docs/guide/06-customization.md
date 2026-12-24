@@ -14,6 +14,7 @@ To map specs, plans, or ADRs to custom locations in your repository, add an opti
   "decisions": "docs/adr",
   "decisionsIndex": "docs/adr/README.md",
   "project": "docs/paddlr/PROJECT.md",
+  "tests": "docs/paddlr/tests",
   "autonomy": {
     "pauseOnAmbiguity": false,
     "pauseBeforeCode": "never"
@@ -31,7 +32,7 @@ Both fields under `autonomy` are optional and validated fail-fast:
 ## Resolution Rules
 
 - **All keys are optional:** Omitted path keys inherit from `root` (default `docs/paddlr`); omitted `autonomy` keys inherit `{ "pauseOnAmbiguity": false, "pauseBeforeCode": "never" }`.
-- **Cascading `root`:** Setting only `{"root": ".paddlr-docs"}` moves `specs`, `plans`, `decisions`, `decisionsIndex`, and `project` under `.paddlr-docs/`.
+- **Cascading `root`:** Setting only `{"root": ".paddlr-docs"}` moves `specs`, `plans`, `decisions`, `decisionsIndex`, `project`, and `tests` under `.paddlr-docs/`.
 - **Partial overrides:** Setting `{"decisions": "docs/adr"}` moves only ADRs while keeping specs and plans under `docs/paddlr/`.
 - **Strict containment & fail-fast validation:** Every path must be a non-empty relative path contained inside the repository root. Malformed JSON, non-string values, absolute paths, path traversal (`../outside`), or invalid `autonomy` keys/values raise a validation error instead of silently falling back.
 

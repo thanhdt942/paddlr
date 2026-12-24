@@ -18,10 +18,10 @@
 - Exposing secrets, tokens, or credentials in code, logs, or docs.
 
 ## 3. Evidence-Based Verification
-- Never claim success without running real verification commands and reporting concrete status (`PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `NOT APPLICABLE`) with captured output.
+- Never claim success without running real verification commands and reporting concrete status (`PASS`, `FAIL`, `BLOCKED`, `NOT RUN`, `SKIPPED`, `NOT APPLICABLE`) with captured output.
 - Compilation or type checks alone do not prove behavioral correctness.
 
 ## 4. Project Memory & Prose
-- Default root is `docs/paddlr/` (`specs/`, `plans/`, `decisions/`, `DECISIONS.md`, `PROJECT.md`); honor any custom overrides in `.paddlr.json` at the repo root.
+- Default root is `docs/paddlr/` (`specs/`, `plans/`, `decisions/`, `tests/` created lazily when needed, `DECISIONS.md`, `PROJECT.md`); honor any custom overrides in `.paddlr.json` at the repo root.
 - Always create a fresh plan file per Level 2/3 request; never overwrite past plans or rewrite accepted ADRs (supersede via `/adr`).
 - Keep prose, docs, and PR descriptions concise, plain English, and aligned with Conventional Commits.

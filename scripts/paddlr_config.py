@@ -12,13 +12,14 @@ from typing import Any, Dict
 
 CONFIG_FILENAME = ".paddlr.json"
 DEFAULT_ROOT = "docs/paddlr"
-ALLOWED_KEYS = ("root", "specs", "plans", "decisions", "decisionsIndex", "project")
+ALLOWED_KEYS = ("root", "specs", "plans", "decisions", "decisionsIndex", "project", "tests")
 DEFAULT_RELATIVE_SUBPATHS = {
     "specs": "specs",
     "plans": "plans",
     "decisions": "decisions",
     "decisionsIndex": "DECISIONS.md",
     "project": "PROJECT.md",
+    "tests": "tests",
 }
 ALLOWED_AUTONOMY_KEYS = ("pauseOnAmbiguity", "pauseBeforeCode")
 ALLOWED_PAUSE_BEFORE_CODE = ("never", "level3", "always")
@@ -68,7 +69,7 @@ def resolve_memory_paths(repo_root: Path) -> Dict[str, Path]:
     """Resolve project memory paths for a repository root.
 
     Returns a dictionary containing `root`, `specs`, `plans`, `decisions`,
-    `decisionsIndex`, and `project` as resolved `Path` objects inside `repo_root`.
+    `decisionsIndex`, `project`, and `tests` as resolved `Path` objects inside `repo_root`.
     Raises `ValueError` if `.paddlr.json` is malformed or contains invalid paths.
     """
     base_root = Path(repo_root).resolve()

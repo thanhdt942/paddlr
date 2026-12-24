@@ -18,6 +18,7 @@ Some capabilities exist as both a playbook and a focused skill. They compose rat
 | Feature delivery | `playbooks/feature.md` | `feature-development` | The playbook owns throughput checkpoints, autonomy, and PR creation; it invokes `feature-development` for the 5-phase SDD lifecycle. |
 | Bug fixing | `playbooks/bug-fix.md` | `sre-debugging` | The playbook owns reproduction, failing-test commits, and PR creation; it invokes `sre-debugging` for 4-phase root-cause analysis. |
 | Review | — | `code-review` vs. `interrogate` | Run `code-review` on every PR for spec alignment and maintainability; run `interrogate` on high-risk or contested designs where only empirically reproduced findings survive. |
+| UI verification | `playbooks/feature.md`, `playbooks/bug-fix.md`, `playbooks/visual-parity.md` | `ui-testing` vs. `test-driven-development` | Playbooks trigger `ui-testing` when user-facing browser or desktop UI criteria apply; `ui-testing` owns UI execution methods, approval/deferral policy, and UI evidence while TDD owns test specs and RED -> GREEN -> REFACTOR. |
 
 ## Single-Agent Baseline and Optional Delegation
 

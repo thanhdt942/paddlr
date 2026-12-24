@@ -78,7 +78,7 @@ After installing, run `/setup-paddlr` (or ask your agent to *"setup paddlr"*) to
 
 ## Core Skills
 
-Paddlr ships **57 Agent Skills** (all lazy-loaded with `disable-model-invocation: true` except `setup-paddlr`), including 22 playbooks under `paddlr-mode` and 26 engineering principles:
+Paddlr ships **59 Agent Skills** (all lazy-loaded with `disable-model-invocation: true` except `setup-paddlr`), including 22 playbooks under `paddlr-mode` and 26 engineering principles:
 
 | Skill | Purpose |
 |---|---|
@@ -88,10 +88,11 @@ Paddlr ships **57 Agent Skills** (all lazy-loaded with `disable-model-invocation
 | `feature-development` | 5-phase SDD feature delivery lifecycle |
 | `writing-specs` / `writing-plans` | Feature specifications and bite-sized contract-first plans |
 | `writing-decisions` / `sync-docs` | Immutable ADRs (`/adr`) and mandatory pre-PR doc-drift checks |
-| `test-driven-development` | Strict RED -> GREEN -> REFACTOR execution |
+| `test-driven-development` | Strict RED -> GREEN -> REFACTOR execution with traceable human-readable test artifacts (`docs/paddlr/tests/`) |
+| `ui-testing` | Browser and desktop UI verification with least-intrusive execution, desktop approval safeguards, deferred verification, and evidence reporting |
 | `sre-debugging` | Evidence-based root-cause investigation before fixing |
 | `code-review` / `interrogate` | Spec-alignment review and adversarial red-teaming |
-| `no-comments` / `unslop` / `correct` | Comment/workaround audit, prose cleanup, and structural mistake prevention |
+| `no-comments` / `unslop` / `correct` / `technical-writing` | Comment/workaround audit, prose cleanup, structural mistake prevention, and technical documentation standards |
 | `why` / `how` / `architect` | Historical rationale, runtime tracing, and boundary/type modeling |
 | `release-management` / `skill-creator` | Governed releases (`RELEASE.md`) and authoring new Agent Skills |
 
@@ -106,6 +107,7 @@ docs/paddlr/
 ├── specs/          # Reviewable feature specifications
 ├── plans/          # Contract-first implementation plans (canonical Task State)
 ├── decisions/      # Granular, immutable Architecture Decision Records (ADRs)
+├── tests/          # Lazy human-readable test cases, run reports, and bug reports
 ├── DECISIONS.md    # Compact single-line-per-decision ADR index
 └── PROJECT.md      # Living snapshot of architecture, stack, and conventions
 ```

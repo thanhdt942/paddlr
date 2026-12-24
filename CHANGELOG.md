@@ -4,6 +4,24 @@ All notable changes to the Paddlr project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.0](https://github.com/thanhdt942/paddlr/compare/v1.5.0...v1.6.0) (2026-12-24)
+
+
+### Features
+
+* **paddlr-mode:** wire ui-testing triggers and deferral hooks into playbooks ([b9ebaf9](https://github.com/thanhdt942/paddlr/commit/b9ebaf9170cd9d5140ceb961b018735d2e30eab4))
+* **plugins:** advertise ui-testing in session hooks, opencode, and paddlr-help ([8e970c3](https://github.com/thanhdt942/paddlr/commit/8e970c3145f6ce1fad0f41e0831756fc7395ebc0))
+* **skills:** add dedicated ui-testing skill and reference guides ([a82009c](https://github.com/thanhdt942/paddlr/commit/a82009c541ef59d148233ba9748bf7435bd968d9))
+* **skills:** add human-readable test artifacts to test-driven-development ([e00c230](https://github.com/thanhdt942/paddlr/commit/e00c23030de47b843737e42293ce87f0927b3a18))
+* **skills:** integrate ui-testing with feature, tdd, and release workflows ([6184fc9](https://github.com/thanhdt942/paddlr/commit/6184fc9b5681ed359ea76b8e79b204ea091fa5a6))
+
+## [1.5.0](https://github.com/thanhdt942/paddlr/compare/v1.4.1...v1.5.0) (2026-12-02)
+
+
+### Features
+
+* **skills:** add technical-writing craft skill and repository project memory ([7e22485](https://github.com/thanhdt942/paddlr/commit/7e22485e1af53c3791bb117195bcc9e011a2b0a8))
+
 ## [1.4.1](https://github.com/thanhdt942/paddlr/compare/v1.4.0...v1.4.1) (2026-11-25)
 
 

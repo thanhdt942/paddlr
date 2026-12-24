@@ -80,7 +80,7 @@ Adapt to the project's config and release type (`Patch`, `Minor`, `Major`, `Pre-
 1. **Configuration Discovery:** Load and verify release config; resolve missing or drifted items; persist any newly confirmed rules.
 2. **Release Planning:** Define release type, target version, scope, source branch/commit, destinations, and applicable steps.
 3. **Release Preparation:** Check scope, bump version, update changelog/release notes, and verify metadata/dependencies.
-4. **Release Validation:** Run required build, test, lint, version consistency, changelog, and artifact checks. **Halt if any required check fails.**
+4. **Release Validation:** Run required build, test, lint, version consistency, changelog, and artifact checks. When the release includes required user-facing UI verification, read `skills/ui-testing/SKILL.md`; required UI checks that remain `NOT RUN` (for example, `Pending interactive approval`), `BLOCKED`, or `FAIL` block release sign-off. **Halt if any required check fails or remains unexecuted.**
 5. **Release Execution:** Execute configured steps (commit, tag, push, package, publish, create release, deploy) only after required authorization.
 6. **Post-release Verification:** Verify Git tag/commit, published artifacts/packages, release page, deployment status, and smoke/health checks. Do not auto-rollback without authorization.
 7. **Release Reporting:** Report version, type, source commit, tag, destinations, artifacts, validation results, deployment status, post-release checks, and known issues/pending actions. Label each item `Completed`, `Failed`, `Skipped`, or `Pending` with evidence.

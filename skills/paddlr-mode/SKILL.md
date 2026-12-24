@@ -22,7 +22,7 @@ The remaining triggers live only here:
 - Code → name the data shape first. Across a function or module boundary → **architect**.
 - Prose, documentation, and PRs → concise, plain English following Conventional Commits and [rules/AGENTS.md](../../rules/AGENTS.md).
 - Before review → run project linters, formatters, and the **code-review** skill.
-- Verification → verify on the real surface using standard project test harnesses (Playwright, Cypress, CLI test suites) via `shell.exec` (**principle-prove-it-works**).
+- Verification → verify on the real surface using standard project test harnesses (UI suites, CLI test suites) via `shell.exec` (**principle-prove-it-works**); when acceptance criteria include user-facing browser or desktop UI behavior, read the **ui-testing** skill (`../ui-testing/SKILL.md`).
 - A number you measured → **benchmark-checklist**.
 - PR status → the **Babysit** playbook. Landing a green stack → the **Shipping** playbook.
 - Bot review comments → judge each on its merits.
@@ -115,3 +115,4 @@ Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensic
 | **Feature Delivery** | `playbooks/feature.md` (orchestration, throughput checkpoint, autonomy, PR) | `feature-development` (5-phase SDD lifecycle checklist) | Use `playbooks/feature.md` as the Paddlr Mode entry point; it invokes `feature-development` for the 5-phase lifecycle. |
 | **Debugging** | `playbooks/bug-fix.md` (repro, TDD repro commit, PR) | `sre-debugging` (4-phase scientific root-cause analysis) | Use `playbooks/bug-fix.md` to orchestrate the fix and PR; it invokes `sre-debugging` during diagnosis. |
 | **Review** | — | `code-review` (spec alignment & maintainability) vs. `interrogate` (adversarial red-teaming; only empirically reproduced findings survive) | Run `code-review` on every PR; run `interrogate` on high-risk, security-sensitive, or contested designs. |
+| **UI Verification** | `playbooks/feature.md`, `playbooks/bug-fix.md`, `playbooks/visual-parity.md` (when/why UI verification runs) | `ui-testing` (UI execution methods, approval/deferral, evidence) vs. `test-driven-development` (test specs, RED -> GREEN -> REFACTOR) | Read `../ui-testing/SKILL.md` when user-facing browser or desktop UI criteria apply; keep TDD in charge of test specs and executable test lifecycles. |
