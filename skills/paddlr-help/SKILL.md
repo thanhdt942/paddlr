@@ -30,6 +30,7 @@ Match the user's question against Paddlr's catalog below (check [paddlr-mode/SKI
 | Check whether code drifted from specs, ADRs, or `PROJECT.md` | `sync-docs` | [sync-docs/SKILL.md](../sync-docs/SKILL.md) |
 | Diagnose and fix a bug scientifically with a failing repro test | `playbooks/bug-fix.md` + `sre-debugging` | [bug-fix.md](../paddlr-mode/playbooks/bug-fix.md) & [sre-debugging/SKILL.md](../sre-debugging/SKILL.md) |
 | Implement code test-first (RED -> GREEN -> REFACTOR) or author traceable test cases, run reports, and bug reports (`docs/paddlr/tests/`) | `test-driven-development` | [test-driven-development/SKILL.md](../test-driven-development/SKILL.md) |
+| Verify user-facing browser or desktop UI behavior, handle desktop control approval/deferral, and capture UI evidence | `ui-testing` | [ui-testing/SKILL.md](../ui-testing/SKILL.md) |
 | Model types, state machines, or module boundaries first | `architect` | [architect/SKILL.md](../architect/SKILL.md) |
 | Review a PR for spec alignment and maintainability | `code-review` | [code-review/SKILL.md](../code-review/SKILL.md) |
 | Adversarially red-team a risky diff (proven repros only) | `interrogate` | [interrogate/SKILL.md](../interrogate/SKILL.md) |
